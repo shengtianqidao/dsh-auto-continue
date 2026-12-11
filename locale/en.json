@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "dsh-auto-continue",
+    "description": "When a model request fails with a 429 rate-limit error, waits five minutes and automatically retries the current step instead of failing the run."
+  }
+}
